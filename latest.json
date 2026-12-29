@@ -1,11 +1,11 @@
 {
-  "version": "0.14.0",
-  "notes": "Effet de la qualité des matières sur un objet fabriqué, copies de sauvegarde quotidiennes avec retour en arrière, âge des données téléchargées et bouton pour tout recharger",
-  "pub_date": "2026-12-29T22:24:53Z",
+  "version": "0.15.0",
+  "notes": "Appli plus légère pendant le jeu, trois phrases vocales de plus : arrivée, mission et solde",
+  "pub_date": "2026-12-29T22:44:36Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUG5rTlJQaFJ4KzBMVnFWQ1JzMm4zU0xxNVNIZU10NGJ6cTUyd3NwT2VoUFBzdFcvK1JOUGlTQmwrZldMVTdrQkZQc3NxNmY4RDR0NGFPMkI2SGluZUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTgzMDkzCWZpbGU6U09TIENpdGl6ZW5fMC4xNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE0LjAKSytoUW1tOXhuMTlKZFplTEh6Nmo5VUhEOHVNem5HV3JMNktkOXNTZVhRYjdRcE9iRDMwQnovUkJackx6RmVYRmxOZFBOeFhBclpacHZWWHVkbS83QkE9PQo=",
-      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.14.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUGw4MkhPUmNlL0dNSTZFSzIwQzhHNkZPbUthQW9Ub3JScDhMUHBpcDhBNGRrMlliS042LzJJOXg4VXJIWnVVUzFOMUd3d1lTSzJ5SUUrYUxXTFZWTGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg0Mjc2CWZpbGU6U09TIENpdGl6ZW5fMC4xNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1LjAKN2lldGdlU1lDek1vTCs1Qnc3RGVWUllwWnQ2dmR6ZjhWMDYvN3JiWU1lSHk1UHlQZUxQbmNwTkNnTVRWdGphUElOTUNoWDFUYkpOZUQyZDF3ZEJ0RHc9PQo=",
+      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.15.0_x64-setup.exe"
     }
   }
 }
