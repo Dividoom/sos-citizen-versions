@@ -1,11 +1,11 @@
 {
-  "version": "0.4.2",
-  "notes": "Alertes dans le style des notifications du jeu ; lieu affiché sans doublon.",
-  "pub_date": "2026-12-29T17:33:32Z",
+  "version": "0.4.3",
+  "notes": "Alertes de combat sur le côté de l'écran, place au choix dans Réglages.",
+  "pub_date": "2026-12-29T17:57:19Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUGtHRTRZQXJ4Qkl2Z2hVdFNqbC9XcUpSaFl0Um8wYkFkMmE2YitaK2pIb3R2a2ZxVU1qaEU3TXkxb0c3dUEzSEN0RUh4VkU0d3A0Ky94V3oyczEzYUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY1NjEyCWZpbGU6U09TIENpdGl6ZW5fMC40LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4yCkpZajNVcjdjTy9TQTdJUCsvV0NJdDZZaldrd0FYNmkvOWxWSHVUZCtxVks4eXNqbkxwQjZFcXhxWmx2cWVFR2JFVkpZd0Rxb0E0VXhvMWs0elpzNEJBPT0K",
-      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.4.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUGlRWHdzcmFtMytmY2V0Z3UzVGZaTFFlNXJuZ2RTNGxtZEdURmkrWU1ZRnNZbnVNZkk1NndydDY0bkdVUVZ1WjlnVm5OUStQMjNpNjc5NVJhZEltOVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY3MDA1CWZpbGU6U09TIENpdGl6ZW5fMC40LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4zCjUwMDFuL3dCaGZuOTlKU3VLb04zVHRZTjNDVk8vN1FaNmRjQkNNL1RmRUlGK1lpNU5TYURzZlRzcGNYZU1icUdLUmMwYWUzSm4wZ0MrWHpKeFdKaUJnPT0K",
+      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.4.3_x64-setup.exe"
     }
   }
 }
