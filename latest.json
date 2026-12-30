@@ -1,11 +1,11 @@
 {
-  "version": "0.19.0",
+  "version": "0.20.0",
   "notes": "Nouvel onglet Wikelo : ce qu’il demande, ce qu’il donne et ce que tu as déjà. Boucles de commerce et filtre « chargement automatique ». Bilan plus complet : genres de missions, taux de réussite, jours d’affilée, records. Toutes les organisations, avec les missions qui les font monter. Option pour garder les noms de missions en anglais.",
-  "pub_date": "2026-12-30T07:33:00Z",
+  "pub_date": "2026-12-30T07:36:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUHRudzAzUzZBMEhEWEpMbmcreGloSVNZTEl2U2JmamV4QkFFK0ZjcmdMUVladElOY0EwWEdENHdlSGhNaVhKZHpVcmN2NUIxVjc0WDFleXQ0MFkzaXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE1OTgwCWZpbGU6U09TIENpdGl6ZW5fMC4xOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE5LjAKdm0zUkVGN1FaWUNpM05tbG41RGsrUHJaZVFjQWtzanF2RlNacWVwMERYQmNtUy91ZlNTMDhDa1lWb2IrVFhaSjdxUDBHdzVCaloyREQ1cEQ5WHQ2QlE9PQo=",
-      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.19.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUHZFVEtwZzdlVjZZYks5eHhpdlE2RDFSUEVZQ2VnM1NDUzRUc2JiWlVpeWpyR2FWV0o4dUl6cjBVWUpCNG80NTF0V3ZkTGx4SmhuTlFBYktzaS9JTlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE2MTg2CWZpbGU6U09TIENpdGl6ZW5fMC4yMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIwLjAKODM1UTh0aGEwTFBRejc1U091c2ZLY1ZSdFk2eXlnMXY0TlRVMVVSRlk4Z3N5VXZPcVdpcVVML1VhOTRHTS9JQ3BGTmdMY1piWDF1bUZadG1NSHEvQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.20.0_x64-setup.exe"
     }
   }
 }
