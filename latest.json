@@ -1,11 +1,11 @@
 {
-  "version": "0.15.1",
-  "notes": "Corrige la page Livraisons bloquée par une très grosse quantité, l'alerte Aaron Halo restée affichée, et les planètes jumelles de la carte",
-  "pub_date": "2026-12-29T22:57:43Z",
+  "version": "0.16.0",
+  "notes": "Missions et marchandises illégales montrées par défaut, avec une phrase en rouge. Même échelle de couleurs pour la rareté des minerais et pour le rang que demande une mission. Livraisons : la mission suivie en jeu préremplit la fiche, et ce que tu livres se compte tout seul.",
+  "pub_date": "2026-12-30T06:11:46Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUGlxS3NrTlNoWHJDeDNaR2cwOUVMUDBmOS9NKzF1bW1PemJaWHEwa2VFSktrMmxhWU4vcE1lTk1XYmdmemZ5Zkx1RjdSUm1HYWhUa3JqY3l4Q2FLNlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg1MDYyCWZpbGU6U09TIENpdGl6ZW5fMC4xNS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1LjEKMTc5RS9MdjhIeWdsbG9JalZsajcvd2E2UmlteTN2MjFORWhrY21lRWRTV2VOSkRYWUVXKys4UzZvUnZVMU9OUndFdVBRYmkrSlYyVlpGbU1OSjhnQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.15.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUG1PVUMvcTlBelFkWEF5UmdHWDJSbGYrR09lSWhUYjMyc2hod2drdmRVM3FsZUphNEdobHdMTWI2SmowVWZXVHV2MHIxRFY4UnV4d21jL24vWnMwT3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjExMTA1CWZpbGU6U09TIENpdGl6ZW5fMC4xNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE2LjAKWUh3WnNQMjU0dGFRYUNwUEkwNWhneFVZM1NjTG4yMU1kd1NjTWVLS2syR2JSNVdVZDZDQVlXeTBwUzRnQjZmRE4wL3JBRSt2M2VyZ0dKZ3RXdVdCREE9PQo=",
+      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.16.0_x64-setup.exe"
     }
   }
 }
