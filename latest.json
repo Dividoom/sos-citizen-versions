@@ -1,11 +1,11 @@
 {
-  "version": "0.25.0",
-  "notes": "Bandeau du vaisseau plus petit, déplaçable, en rouge sous 25 %. Traduction : réglages et touches de nouveau en français, plans et détails des missions repris de tes anciens fichiers.",
-  "pub_date": "2026-12-30T13:28:31Z",
+  "version": "0.26.0",
+  "notes": "Nouvelle interface : menu à gauche, missions en tableau, vaisseaux en grand, meilleur trajet sur une ligne, réglages rangés par onglets.",
+  "pub_date": "2026-12-30T15:37:47Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUGlZS1lFb2gwWFRWZFNremhpNk9FTm5YVjBrWWR6czYxRGtkQWQvZjBhdGhLUDJ6WXVwY0wzUjlMcXY4dStjRk1yVlBIaUQzS0VoV1YrSGxjSnFSclFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM3MzExCWZpbGU6U09TIENpdGl6ZW5fMC4yNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI1LjAKcDI1OUVuRHB0RXhBQUcxZ0x6alhTUG01Z2ExM1NoU2Yra3NwSVliM0ZEc3I1NWx3ZkRjSzROa00xWEVGOU5iVXFnYUNTblVuTXFsZXdkRnl3RVVnRGc9PQo=",
-      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.25.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUGx6REhXcXJkT2tmbVFhT3dLcUxBSFZyd0dJbkhobEtmT2ZybmdQY0ZZb0hqQ2pJem5pTDQ4T1Q3M2xaK2hwZU9ZcFlHT2F4ckl3R2MveW9rcTZadGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ1MDY3CWZpbGU6U09TIENpdGl6ZW5fMC4yNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI2LjAKd0NWNEdNZDhGMDl2T1BnT0k0TzJhSWkyTkNxd1d1QmhVbng0alVjVEFVUHlDUXFHVFkzWEJMREZ0dGFPUjJxa0c4U3pQMkJDdjhGbVpHOGY2NGlWQUE9PQo=",
+      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.26.0_x64-setup.exe"
     }
   }
 }
