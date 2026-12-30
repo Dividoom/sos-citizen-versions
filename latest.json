@@ -1,11 +1,11 @@
 {
-  "version": "0.22.0",
-  "notes": "Journal du jeu lu en direct (à couper dans Réglages), tableau de chasse, vaisseaux rangés par lieu, rappels de raffinage et d'assurance, serveur et coupures, touches changées, version du jeu",
-  "pub_date": "2026-12-30T08:33:05Z",
+  "version": "0.23.0",
+  "notes": "Fiches en français pour les vaisseaux, les pièces, les plans et les objets de l’inventaire. Noms français des armes et missiles dans Équiper. 63 noms mal traduits corrigés dans l’appli.",
+  "pub_date": "2026-12-30T09:11:51Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUHF4dDg4aHV3aGR5VHlCcWtqS3ZWMU5aKzlHZldTUFMwS3d5OGNWZFIzdXh6Rnh1SGsxRUpqRXlGTVlwdmQwWDlFc09BOXBoR08xejJSc3lyc2Q4Y1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE5NTg1CWZpbGU6U09TIENpdGl6ZW5fMC4yMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIyLjAKT29YNGk4YW0xcnJnVnN0QWs1ZFhvbThXdjRZQ2dlcXR0RFFEYm5MQ1QyYnVqS1pjdUcvUG5peHBrdHhMK0lTYWMwcjh3am55NzJTdFZwTXpvNWxZQ1E9PQo=",
-      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.22.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUHZCNzk4MHVMU1B2Yk1PL0RGcGowU1V2b3dhRWh0NHVvclVwNDhyUXB6NXk2STRqd0d0UnE5aXJZSEUxbTh1ZFhoTjlmTXhpdFRHMThTaDgzWkNnaGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjIxOTExCWZpbGU6U09TIENpdGl6ZW5fMC4yMy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIzLjAKMTJFcVVRU0M5UmtaZTNSUm9JdkUxenYrTVJKcFdaNVBnS0JnQXVrZVRwNURjb3VMN2xnd1lNMlNQeW1BSkNURGIzMXdsVW14Wlo0bVltRWg1TlNDQmc9PQo=",
+      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.23.0_x64-setup.exe"
     }
   }
 }
