@@ -1,11 +1,11 @@
 {
-  "version": "0.21.0",
-  "notes": "État des serveurs de CIG en haut de l’appli, avec une alerte quand CIG annonce une panne ou une maintenance, puis au retour. Lu sur la page officielle toutes les cinq minutes ; se coupe dans Réglages.",
-  "pub_date": "2026-12-30T08:18:02Z",
+  "version": "0.22.0",
+  "notes": "Journal du jeu lu en direct (à couper dans Réglages), tableau de chasse, vaisseaux rangés par lieu, rappels de raffinage et d'assurance, serveur et coupures, touches changées, version du jeu",
+  "pub_date": "2026-12-30T08:33:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUHE2clUwU1ZpTFR5d01VOEtzN1pjQnZGV1VLWWNkZHlySkRVMkc4RGxOVm1CdnBWRTkwSWZvVFdSZVZBVDJLQ2VZUzJmS0RwakU4MGZ5YmtFSnNpeFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE4NjgyCWZpbGU6U09TIENpdGl6ZW5fMC4yMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIxLjAKeUhBVVpRN21uK3pVb2I0WFl6K251WG91bUxJdTlseEduQXN0Z1BoM2FIY09OZ2xERFFBbkliMmlYd2Fia2p4SkxrR3RaUmxaanZTdHJVVlVXWjJVQ0E9PQo=",
-      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.21.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZnVKV0NoKytqUHF4dDg4aHV3aGR5VHlCcWtqS3ZWMU5aKzlHZldTUFMwS3d5OGNWZFIzdXh6Rnh1SGsxRUpqRXlGTVlwdmQwWDlFc09BOXBoR08xejJSc3lyc2Q4Y1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE5NTg1CWZpbGU6U09TIENpdGl6ZW5fMC4yMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIyLjAKT29YNGk4YW0xcnJnVnN0QWs1ZFhvbThXdjRZQ2dlcXR0RFFEYm5MQ1QyYnVqS1pjdUcvUG5peHBrdHhMK0lTYWMwcjh3am55NzJTdFZwTXpvNWxZQ1E9PQo=",
+      "url": "https://raw.githubusercontent.com/Dividoom/sos-citizen-versions/main/SOS-Citizen_0.22.0_x64-setup.exe"
     }
   }
 }
